@@ -1,0 +1,11 @@
+gantt
+    title Project Timeline
+    dateFormat YYYY-MM-DD
+    section Planning
+    Define requirements    :done, req, 2023-01-01, 2023-01-10
+    Design architecture    :done, des, after req, 10d
+    section Development
+    Implement features     :active, impl, after des, 30d
+    Testing                :test, after impl, 10d
+    section Deployment
+    Deploy to production   :dep, after test, 5d

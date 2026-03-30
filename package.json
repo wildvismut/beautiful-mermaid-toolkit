@@ -1,0 +1,30 @@
+{
+  "name": "mermaid-test",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+   "render": "node scripts/render-all.mjs",
+    "themes": "node scripts/render-all.mjs --list-themes",
+    "render:light": "node scripts/render-all.mjs --theme github-light",
+    "render:dark": "node scripts/render-all.mjs --theme github-dark",
+    "render:tokyo": "node scripts/render-all.mjs --theme tokyo-night",
+    "render:dracula": "node scripts/render-all.mjs --theme dracula",
+    "render:spring": "node scripts/render-all.mjs --theme spring-dark",
+    "render:order-flow": "node scripts/render-all.mjs --diagram order-flow",
+    "render:payment-sequence": "node scripts/render-all.mjs --diagram payment-sequence",
+    "render:flowchart": "node scripts/render-all.mjs --diagram flowchart",
+    "render:gantt": "node scripts/render-all.mjs --diagram gantt",
+    "render:er-diagram": "node scripts/render-all.mjs --diagram er-diagram",
+    "render:state-diagram": "node scripts/render-all.mjs --diagram state-diagram"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "beautiful-mermaid": "^1.1.3",
+    "fast-glob": "^3.3.3"
+  }
+}
+

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 616.7760000000001 191.8" width="616.7760000000001" height="191.8" style="--bg:#282a36;--fg:#f8f8f2;--line:#6272a4;--accent:#bd93f9;--muted:#6272a4;background:var(--bg)">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap');
+  text { font-family: 'Inter', system-ui, sans-serif; }
+  svg {
+    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
+    --_text:          var(--fg);
+    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
+    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
+    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
+    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
+    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
+    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
+    --_group-fill:    var(--bg);
+    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
+    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
+    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
+  }
+</style>
+<defs>
+  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
+    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
+    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+</defs>
+<polyline class="edge" data-from="FE" data-to="API" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="136.784,99.4 176.784,99.4" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="API" data-to="DB" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="310.618,99.4 330.618,99.4 330.618,65.45 350.6180000000001,65.45" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="API" data-to="KAFKA" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="310.618,99.4 330.618,99.4 330.618,133.35000000000002 350.618,133.35000000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="KAFKA" data-to="CONS" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="426.654,133.35000000000002 466.654,133.35000000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<g class="node" data-id="FE" data-label="Frontend" data-shape="rectangle">
+  <rect x="40" y="80.95" width="96.78399999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="88.392" y="99.4" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Frontend</text>
+</g>
+<g class="node" data-id="API" data-label="Spring Boot API" data-shape="rectangle">
+  <rect x="176.784" y="80.95" width="133.834" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="243.701" y="99.4" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Spring Boot API</text>
+</g>
+<g class="node" data-id="DB" data-label="PostgreSQL" data-shape="cylinder">
+  <rect x="350.6180000000001" y="47" width="116.04999999999998" height="36.900000000000006" fill="var(--_node-fill)" stroke="none" />
+  <line x1="350.6180000000001" y1="47" x2="350.6180000000001" y2="83.9" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <line x1="466.6680000000001" y1="47" x2="466.6680000000001" y2="83.9" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <ellipse cx="408.6430000000001" cy="83.9" rx="58.02499999999999" ry="7" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <ellipse cx="408.6430000000001" cy="47" rx="58.02499999999999" ry="7" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="408.6430000000001" y="65.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">PostgreSQL</text>
+</g>
+<g class="node" data-id="KAFKA" data-label="Kafka" data-shape="rectangle">
+  <rect x="350.618" y="114.9" width="76.036" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="388.63599999999997" y="133.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Kafka</text>
+</g>
+<g class="node" data-id="CONS" data-label="Consumers" data-shape="rectangle">
+  <rect x="466.654" y="114.9" width="110.122" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="521.715" y="133.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Consumers</text>
+</g>
+</svg>

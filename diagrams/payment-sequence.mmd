@@ -1,0 +1,9 @@
+sequenceDiagram
+    participant FE as Frontend
+    participant API as Spring API
+    participant EXT as External API
+
+    FE->>API: POST /payments
+    API->>EXT: create payment
+    EXT-->>API: 200 OK
+    API-->>FE: 201 Created

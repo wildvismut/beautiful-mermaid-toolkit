@@ -1,0 +1,5 @@
+flowchart LR
+    FE[Frontend] --> API[Spring Boot API]
+    API --> DB[(PostgreSQL)]
+    API --> KAFKA[Kafka]
+    KAFKA --> CONS[Consumers]
